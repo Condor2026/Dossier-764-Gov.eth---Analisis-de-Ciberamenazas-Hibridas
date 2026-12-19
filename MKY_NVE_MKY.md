@@ -2,6 +2,8 @@ INFORME CTI – FORMATO CLEAR
 Asunto: Maniac Murder Cult (MKY / MMC / MKU) — Base de referencia para investigación OSINT profunda
 Clasificación: OPEN SOURCE / UNCLASSIFIED
 
+![Condor](MKY_NVE_MKY.jpg)
+
 Autor: Condor2026
 Fecha: 19 de diciembre de 2026
 Preparador: Análisis basado exclusivamente en fuentes abiertas oficiales y de investigación
