@@ -3,6 +3,7 @@
 </p>
 
 # 🦅 Condor2026 – Investigador de Amenazas | Purple Team | OSINT Developer | 764 | Gov.eth | CIBERCRIME
+![Condor](746.jpeg)
 
 **Proyecto:** Dossier 764 & Gov.eth - Análisis de Ciberamenazas Híbridas
 **Autor:** Condor2026
