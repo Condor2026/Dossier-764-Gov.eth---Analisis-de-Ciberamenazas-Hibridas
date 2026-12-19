@@ -2,8 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=00FF00&center=true&vCenter=true&width=600&lines=Condor2026+%7C+Threat+Intelligence;OSINT+%7C+CTI+%7C+Purple+Team;Dossier+764+%26+Gov.eth;An%C3%A1lisis+de+Ciberamenazas+H%C3%ADbridas" alt="Typing animation" />
 </p>
 
-Claro — con sintaxis Markdown `![]()`:
-
 ![TLP:WHITE](https://img.shields.io/badge/TLP%3AWHITE-00FF00?style=for-the-badge)
 ![OSINT](https://img.shields.io/badge/OSINT-Fuentes%20P%C3%BAblicas-00FF00?style=for-the-badge)
 ![CTI](https://img.shields.io/badge/CTI-Threat%20Intelligence-blue?style=for-the-badge)
